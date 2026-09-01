@@ -277,6 +277,23 @@ color:#062B56;
 font-size: 1.1rem;
 }
 
+/* Sección Telegram Feed */
+.telegram-section {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.telegram-embed-container {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+}
+
 /* Acordeón para FAQ interactivo */
 .faq-container {
 max-width: 800px;
@@ -489,6 +506,7 @@ padding: 60px 5%;
 <li><a href="#servicios">Servicios</a></li>
 <li><a href="#materiales">Materiales</a></li>
 <li><a href="#galeria">Galería</a></li>
+<li><a href="#telegram">Canal En Vivo</a></li>
 <li><a href="#faq">Preguntas</a></li>
 <li><a href="#contacto">Contacto</a></li>
 </ul>
@@ -691,7 +709,31 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
 
 </section>
 
-<section id="faq" style="background: #eef2f7;">
+<!-- SECCIÓN CONECTADA A TELEGRAM EN TIEMPO REAL -->
+<section id="telegram" style="background: #eef2f7;">
+  <h2 class="section-title">Últimos Proyectos en Vivo</h2>
+  <div class="telegram-section">
+    <p style="margin-bottom: 20px; font-size: 1.1rem; color: #555;">
+      Sigue en directo todas las nuevas instalaciones y trabajos entregados publicadas en nuestro canal oficial.
+    </p>
+    
+    <div class="telegram-embed-container">
+      <script async src="https://telegram.org/js/telegram-widget.js?22" 
+              data-telegram-post="puertasyventanasbuacier/1" 
+              data-width="100%" 
+              data-userpic="false">
+      </script>
+    </div>
+
+    <div style="margin-top: 30px;">
+      <a href="https://t.me/puertasyventanasbuacier" target="_blank" class="btn" style="background: #0088cc; box-shadow: 0 4px 15px rgba(0, 136, 204, 0.4);">
+        <i class="fab fa-telegram-plane"></i> Unirme al Canal de Telegram
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background: #ffffff;">
 
 <h2 class="section-title">Preguntas Frecuentes</h2>
 
