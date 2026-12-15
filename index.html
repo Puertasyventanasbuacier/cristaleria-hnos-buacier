@@ -580,6 +580,33 @@ body{padding-bottom:62px}
 .whatsapp{bottom:78px;right:14px;width:54px;height:54px;font-size:27px}
 }
 
+
+html{scroll-behavior:smooth;scroll-padding-top:105px}
+body{font-size:17px}
+.hero{min-height:650px;height:calc(100vh - 75px);background-image:linear-gradient(90deg,rgba(2,21,45,.78),rgba(2,21,45,.43)),url('cocina-roble.jpeg')}
+.hero-content{max-width:850px;background:rgba(2,21,45,.34);padding:34px 38px;border-radius:18px;backdrop-filter:blur(2px)}
+.hero h1{font-size:clamp(2.3rem,4vw,3.6rem);line-height:1.18;text-shadow:0 2px 8px rgba(0,0,0,.3)}
+.hero p{font-size:1.22rem;line-height:1.7}
+.hero-actions .btn{font-size:1.05rem;padding:17px 38px}
+.contacto-grid{gap:13px}
+.contacto-item{min-height:72px}
+.contacto-item span{font-size:12px}
+.contacto-item strong,.contacto-item a{font-size:17px}
+.footer-links{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin-top:12px}
+.footer-links a{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.footer-links a:hover{color:#25D366}
+@media(max-width:768px){
+.hero{min-height:620px;height:auto;padding:125px 16px 80px}
+.hero-content{padding:25px 18px}
+.hero h1{font-size:2.15rem}
+.hero p{font-size:1.08rem}
+nav ul li a{font-size:17px;padding:13px 6px}
+section{padding:65px 6%}
+.section-title{font-size:2rem}
+.footer-links{gap:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
 </style>
 </head>
 
@@ -601,13 +628,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu"><i class="fas fa-bars"></i></button>
 <ul id="main-menu">
 <li><a href="#inicio">Inicio</a></li>
-<li><a href="#nosotros">Nosotros</a></li>
 <li><a href="#servicios">Servicios</a></li>
-<li><a href="#materiales">Materiales</a></li>
 <li><a href="#galeria">Galería</a></li>
-<li><a href="#telegram">Canal En Vivo</a></li>
-<li><a href="#faq">Preguntas</a></li>
+<li><a href="#cotizar">Cotizar</a></li>
 <li><a href="#contacto">Contacto</a></li>
+<li><a href="https://www.facebook.com/PuertasyventanasBuacier/" target="_blank" rel="noopener">Facebook</a></li>
 </ul>
 
 </nav>
@@ -618,13 +643,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="hero-content">
 
-<h1>Transformamos tus espacios con aluminio y cristal de calidad</h1>
+<h1>Aluminio y cristal de calidad, hechos a la medida de tus espacios</h1>
 
 <p>
-Diseñamos, fabricamos e instalamos gabinetes de cocina, puertas, ventanas, closets y vitrinas a la medida en Santo Domingo Este y el Gran Santo Domingo.
+Creamos soluciones elegantes y duraderas para hogares y negocios: gabinetes, puertas, ventanas, closets y vitrinas, con fabricación e instalación profesional en Santo Domingo Este y el Gran Santo Domingo.
 </p>
 
-<div class="hero-actions"><a href="#cotizar" class="btn">Solicitar cotización</a><a href="#galeria" class="btn btn-secondary">Ver nuestros proyectos</a></div>
+<div class="hero-actions"><a href="#cotizar" class="btn">Solicitar una cotización</a></div>
 
 </div>
 
@@ -867,10 +892,10 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
     
     <div class="contacto-grid">
         <div class="contacto-item">
-            <i class="fas fa-phone-alt"></i>
+            <i class="fab fa-whatsapp"></i>
             <div>
-                <span>Oficina</span>
-                <strong><a href="tel:+18096068170">809-606-8170</a></strong>
+                <span>WhatsApp 1</span>
+                <strong><a href="https://wa.me/18296962274" target="_blank" rel="noopener">829-696-2274</a></strong>
             </div>
         </div>
 
@@ -892,6 +917,14 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
         </div>
 
         <div class="contacto-item">
+            <i class="fab fa-facebook"></i>
+            <div>
+                <span>Facebook</span>
+                <strong><a href="https://www.facebook.com/PuertasyventanasBuacier/" target="_blank" rel="noopener">Puertas y Ventanas Buacier</a></strong>
+            </div>
+        </div>
+
+        <div class="contacto-item">
             <i class="fab fa-instagram"></i>
             <div>
                 <span>Instagram</span>
@@ -900,13 +933,30 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
         </div>
     </div>
 
-    <a href="https://wa.me/18296962274" class="btn">Hablar por WhatsApp 829-696-2274</a><p style="margin-top:12px">También puedes escribir al <a style="color:#fff" href="https://wa.me/18096068170">809-606-8170</a>.</p>
+    <a href="https://wa.me/18296962274" class="btn">Hablar por WhatsApp</a>
 </div>
 
 </section>
 
+<section id="aviso-legal" style="background:#f4f6f8;padding-top:55px;padding-bottom:35px">
+<h2 class="section-title">Aviso legal</h2>
+<div class="about">
+<p>Este sitio web presenta los servicios, trabajos y medios de contacto de Cristalería Hnos. Buacier. La información y las imágenes tienen fines informativos; los diseños, materiales, medidas, disponibilidad, precios y tiempos de entrega se confirman al evaluar cada proyecto y preparar su cotización.</p>
+<p>Los datos que escribas en el formulario no se envían automáticamente: al pulsar el botón se abrirá WhatsApp para que revises y decidas si deseas enviar el mensaje. Puedes consultar nuestras redes sociales o contactarnos para cualquier aclaración.</p>
+</div>
+</section>
+
+<section id="normas" style="background:#ffffff;padding-top:45px;padding-bottom:55px">
+<h2 class="section-title">Normas de uso de la página</h2>
+<div class="about">
+<p>Al utilizar esta página, te pedimos mantener una comunicación respetuosa, proporcionar información correcta al solicitar una cotización y utilizar los canales de contacto para consultas relacionadas con nuestros servicios.</p>
+<p>Las fotografías y textos muestran trabajos y productos de referencia. No se autoriza copiar o reutilizar el contenido del sitio sin permiso. Las cotizaciones finales dependerán de las medidas, materiales, diseño y condiciones particulares de cada proyecto.</p>
+</div>
+</section>
+
 <footer>
-© 2026 Cristalería Hnos. Buacier - Todos los derechos reservados
+<p>© 2026 Cristalería Hnos. Buacier - Todos los derechos reservados</p>
+<p class="footer-links"><a href="#aviso-legal">Aviso legal</a><a href="#normas">Normas de uso</a><a href="https://www.facebook.com/PuertasyventanasBuacier/" target="_blank" rel="noopener">Facebook</a></p>
 </footer>
 
 <a class="whatsapp"
@@ -915,7 +965,7 @@ target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
 💬
 </a>
 
-<div class="mobile-contact"><a href="https://wa.me/18296962274">WhatsApp 829</a><a href="https://wa.me/18096068170">WhatsApp 809</a><a href="tel:+18096068170">Llamar</a></div>
+<div class="mobile-contact"><a href="https://wa.me/18296962274">WhatsApp 829</a><a href="https://wa.me/18096068170">WhatsApp 809</a><a href="#cotizar">Cotizar</a></div>
 <script>
 const menuButton=document.querySelector(".nav-toggle");const mainMenu=document.getElementById("main-menu");if(menuButton&&mainMenu){menuButton.addEventListener("click",()=>{const opened=mainMenu.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(opened));});mainMenu.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{mainMenu.classList.remove("open");menuButton.setAttribute("aria-expanded","false");}));}
 document.querySelectorAll(".card-cta").forEach(link=>link.addEventListener("click",()=>{document.getElementById("quote-service").value=link.dataset.service;}));
