@@ -607,6 +607,17 @@ section{padding:65px 6%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
+
+.legal-area{background:#f4f6f8;padding:18px 6% 22px}
+.legal-accordion{max-width:900px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.legal-detail{background:#fff;border:1px solid #d8e0e8;border-radius:10px;overflow:hidden}
+.legal-detail summary{cursor:pointer;list-style:none;padding:15px 20px;color:#062B56;font-size:17px;font-weight:700}
+.legal-detail summary::-webkit-details-marker{display:none}
+.legal-detail summary::after{content:'+';float:right;color:#159b58;font-size:22px;line-height:18px}
+.legal-detail[open] summary::after{content:'−'}
+.legal-content{padding:0 20px 15px;color:#334155;line-height:1.65;font-size:15px}
+.legal-content p{margin:8px 0}
+
 </style>
 </head>
 
@@ -938,25 +949,28 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
 
 </section>
 
-<section id="aviso-legal" style="background:#f4f6f8;padding-top:55px;padding-bottom:35px">
-<h2 class="section-title">Aviso legal</h2>
-<div class="about">
+<section class="legal-area" aria-label="Información legal">
+<div class="legal-accordion">
+<details class="legal-detail" id="aviso-legal">
+<summary>Avisos legales</summary>
+<div class="legal-content">
 <p>Este sitio web presenta los servicios, trabajos y medios de contacto de Cristalería Hnos. Buacier. La información y las imágenes tienen fines informativos; los diseños, materiales, medidas, disponibilidad, precios y tiempos de entrega se confirman al evaluar cada proyecto y preparar su cotización.</p>
 <p>Los datos que escribas en el formulario no se envían automáticamente: al pulsar el botón se abrirá WhatsApp para que revises y decidas si deseas enviar el mensaje. Puedes consultar nuestras redes sociales o contactarnos para cualquier aclaración.</p>
 </div>
-</section>
-
-<section id="normas" style="background:#ffffff;padding-top:45px;padding-bottom:55px">
-<h2 class="section-title">Normas de uso de la página</h2>
-<div class="about">
+</details>
+<details class="legal-detail" id="normas">
+<summary>Normas de uso</summary>
+<div class="legal-content">
 <p>Al utilizar esta página, te pedimos mantener una comunicación respetuosa, proporcionar información correcta al solicitar una cotización y utilizar los canales de contacto para consultas relacionadas con nuestros servicios.</p>
 <p>Las fotografías y textos muestran trabajos y productos de referencia. No se autoriza copiar o reutilizar el contenido del sitio sin permiso. Las cotizaciones finales dependerán de las medidas, materiales, diseño y condiciones particulares de cada proyecto.</p>
+</div>
+</details>
 </div>
 </section>
 
 <footer>
 <p>© 2026 Cristalería Hnos. Buacier - Todos los derechos reservados</p>
-<p class="footer-links"><a href="#aviso-legal">Aviso legal</a><a href="#normas">Normas de uso</a><a href="https://www.facebook.com/PuertasyventanasBuacier/" target="_blank" rel="noopener">Facebook</a></p>
+<p class="footer-links"><a href="#aviso-legal">Avisos legales</a><a href="#normas">Normas de uso</a><a href="https://www.facebook.com/PuertasyventanasBuacier/" target="_blank" rel="noopener">Facebook</a></p>
 </footer>
 
 <a class="whatsapp"
