@@ -33,10 +33,13 @@ src="https://www.facebook.com/tr?id=1483868973926189&ev=PageView&noscript=1"
 
 <title>Cristalería Hnos. Buacier | Gabinetes, Puertas y Ventanas</title>
 
-<meta name="description" content="Fabricación e instalación de gabinetes de cocina, puertas, ventanas, vitrinas, closets y trabajos en aluminio y cristal en Santo Domingo Este.">
+<meta name="description" content="Fabricamos e instalamos gabinetes de cocina en aluminio, puertas, ventanas, closets en espejo y vitrinas en Santo Domingo Este. Solicita tu cotización por WhatsApp.">
 
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#062B56">
+<meta property="og:site_name" content="Cristalería Hnos. Buacier">
+<meta property="og:url" content="https://cristaleria-hnos-buacier.pages.dev/">
+<link rel="canonical" href="https://cristaleria-hnos-buacier.pages.dev/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_DO">
 <meta property="og:title" content="Cristalería Hnos. Buacier | Gabinetes, Puertas y Ventanas">
@@ -48,7 +51,7 @@ src="https://www.facebook.com/tr?id=1483868973926189&ev=PageView&noscript=1"
   "@type": "LocalBusiness",
   "name": "Cristalería Hnos. Buacier",
   "description": "Fabricación e instalación de gabinetes de cocina en aluminio, puertas, ventanas, vitrinas y closets en espejo.",
-  "telephone": "+1-809-606-8170",
+  "telephone": ["+1-809-606-8170", "+1-829-696-2274"],
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Ensanche Isabelita",
@@ -540,6 +543,43 @@ padding: 60px 5%;
 
 }
 
+
+.hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-secondary{background:#fff;color:#062B56;box-shadow:none}
+.btn-secondary:hover{background:#eaf1f8}
+.card-cta{display:inline-block;margin-top:16px;color:#087b43;font-weight:bold;text-decoration:none}
+.card-cta:hover{text-decoration:underline}
+.nav-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:8px;padding:9px 12px;font-size:20px;cursor:pointer}
+.quote-section{background:#eef3f8}
+.quote-wrap{max-width:850px;margin:auto;background:#fff;padding:32px;border-radius:18px;box-shadow:0 8px 28px rgba(0,0,0,.08)}
+.quote-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;text-align:left}
+.quote-form label{display:block;font-weight:bold;color:#062B56;margin-bottom:6px}
+.quote-form input,.quote-form select,.quote-form textarea{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;background:#fff}
+.quote-form textarea{min-height:110px;resize:vertical}
+.quote-form .full{grid-column:1/-1}
+.quote-note{text-align:center;color:#526174;font-size:.9rem;margin-top:12px}
+.mobile-contact{display:none}
+@media(max-width:768px){
+nav{flex-direction:row;align-items:center;flex-wrap:wrap}
+.logo{font-size:16px;gap:9px}
+.logo img{height:52px;width:52px}
+.nav-toggle{display:block}
+nav ul{display:none;flex-direction:column;width:100%;gap:0;margin-top:8px;padding:6px 0}
+nav ul.open{display:flex}
+nav ul li a{display:block;padding:10px 4px}
+.hero{min-height:680px;height:auto;padding:150px 18px 100px}
+.hero h1{font-size:2.2rem}
+.hero p{font-size:1.1rem}
+.quote-form{grid-template-columns:1fr}
+.quote-form .full{grid-column:auto}
+.quote-wrap{padding:22px 17px}
+.mobile-contact{position:fixed;bottom:0;left:0;right:0;display:flex;z-index:1900;background:#fff;box-shadow:0 -3px 15px rgba(0,0,0,.16);padding:8px;gap:8px}
+.mobile-contact a{flex:1;text-align:center;text-decoration:none;color:#fff;background:#062B56;padding:12px 5px;border-radius:9px;font-weight:bold;font-size:13px}
+.mobile-contact a:first-child{background:#25D366}
+body{padding-bottom:62px}
+.whatsapp{bottom:78px;right:14px;width:54px;height:54px;font-size:27px}
+}
+
 </style>
 </head>
 
@@ -558,7 +598,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <span>Cristalería Hnos. Buacier</span>
 </div>
 
-<ul>
+<button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-menu"><i class="fas fa-bars"></i></button>
+<ul id="main-menu">
 <li><a href="#inicio">Inicio</a></li>
 <li><a href="#nosotros">Nosotros</a></li>
 <li><a href="#servicios">Servicios</a></li>
@@ -577,16 +618,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <div class="hero-content">
 
-<h1>CRISTALERÍA HNOS. BUACIER</h1>
+<h1>Transformamos tus espacios con aluminio y cristal de calidad</h1>
 
 <p>
-Especialistas en gabinetes de cocina, puertas, ventanas,
-vitrinas y estructuras en aluminio y cristal.
+Diseñamos, fabricamos e instalamos gabinetes de cocina, puertas, ventanas, closets y vitrinas a la medida en Santo Domingo Este y el Gran Santo Domingo.
 </p>
 
-<a href="https://wa.me/18296962274" class="btn">
-Solicitar Cotización
-</a>
+<div class="hero-actions"><a href="#cotizar" class="btn">Solicitar cotización</a><a href="#galeria" class="btn btn-secondary">Ver nuestros proyectos</a></div>
 
 </div>
 
@@ -620,7 +658,7 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
 </div>
 <div class="card-content">
 <h3>Gabinetes de Cocina</h3>
-<p>Diseños modernos y personalizados, resistentes a la humedad y plagas con estructuras base duraderas de aluminio.</p>
+<p>Diseños modernos y personalizados, resistentes a la humedad y plagas con estructuras base duraderas de aluminio.</p><a class="card-cta" href="#cotizar" data-service="Gabinetes de cocina">Cotizar este servicio →</a>
 </div>
 </div>
 
@@ -630,7 +668,7 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
 </div>
 <div class="card-content">
 <h3>Puertas y Ventanas</h3>
-<p>Aluminio y cristal de alta resistencia. Diseños correderos y batientes con ingeniería acústica y hermética.</p>
+<p>Aluminio y cristal de alta resistencia. Diseños correderos y batientes con ingeniería acústica y hermética.</p><a class="card-cta" href="#cotizar" data-service="Puertas y ventanas">Cotizar este servicio →</a>
 </div>
 </div>
 
@@ -640,7 +678,7 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
 </div>
 <div class="card-content">
 <h3>Closets en Espejo</h3>
-<p>Fabricación e instalación profesional a la medida. Estructuras sólidas con hojas correderas de espejo que amplían tus espacios.</p>
+<p>Fabricación e instalación profesional a la medida. Estructuras sólidas con hojas correderas de espejo que amplían tus espacios.</p><a class="card-cta" href="#cotizar" data-service="Closets en espejo">Cotizar este servicio →</a>
 </div>
 </div>
 
@@ -650,7 +688,7 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
 </div>
 <div class="card-content">
 <h3>Vitrinas Comerciales</h3>
-<p>Exhibidores impecables para negocios y comercios con estantería reforzada que realza tus productos.</p>
+<p>Exhibidores impecables para negocios y comercios con estantería reforzada que realza tus productos.</p><a class="card-cta" href="#cotizar" data-service="Vitrinas comerciales">Cotizar este servicio →</a>
 </div>
 </div>
 
@@ -821,6 +859,7 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
 
 </section>
 
+<section class="quote-section" id="cotizar"><h2 class="section-title">Solicita tu cotización</h2><div class="quote-wrap"><form class="quote-form" id="quote-form"><div><label for="quote-service">¿Qué necesitas?</label><select id="quote-service" required><option value="">Selecciona un servicio</option><option>Gabinetes de cocina</option><option>Puertas y ventanas</option><option>Closets en espejo</option><option>Vitrinas comerciales</option><option>Otro trabajo en aluminio y cristal</option></select></div><div><label for="quote-zone">¿En qué zona estás?</label><input id="quote-zone" type="text" placeholder="Ej. Ensanche Isabelita" required></div><div class="full"><label for="quote-details">Cuéntanos qué proyecto tienes</label><textarea id="quote-details" placeholder="Medidas aproximadas, tipo de diseño, color, cantidad o cualquier detalle útil..."></textarea></div><div class="full"><button class="btn" type="submit" style="border:0;cursor:pointer;width:100%">Enviar solicitud por WhatsApp</button><p class="quote-note">Se abrirá WhatsApp con los detalles para que puedas revisar y enviar tu solicitud. También puedes adjuntar fotos desde WhatsApp.</p></div></form></div></section>
 <section class="contact" id="contacto">
 
 <div class="contacto-container">
@@ -843,7 +882,8 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
             </div>
         </div>
 
-        <div class="contacto-item">
+        <div class="contacto-item"><i class="fab fa-whatsapp"></i><div><span>WhatsApp 2</span><strong><a href="https://wa.me/18096068170" target="_blank" rel="noopener">809-606-8170</a></strong></div></div>
+<div class="contacto-item">
             <i class="fas fa-map-marker-alt"></i>
             <div>
                 <span>Ubicación</span>
@@ -860,9 +900,7 @@ y cristal. Ofrecemos calidad, garantía y acabados profesionales.
         </div>
     </div>
 
-    <a href="https://wa.me/18296962274" class="btn">
-        Hablar por WhatsApp
-    </a>
+    <a href="https://wa.me/18296962274" class="btn">Hablar por WhatsApp 829-696-2274</a><p style="margin-top:12px">También puedes escribir al <a style="color:#fff" href="https://wa.me/18096068170">809-606-8170</a>.</p>
 </div>
 
 </section>
@@ -877,7 +915,11 @@ target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
 💬
 </a>
 
+<div class="mobile-contact"><a href="https://wa.me/18296962274">WhatsApp 829</a><a href="https://wa.me/18096068170">WhatsApp 809</a><a href="tel:+18096068170">Llamar</a></div>
 <script>
+const menuButton=document.querySelector(".nav-toggle");const mainMenu=document.getElementById("main-menu");if(menuButton&&mainMenu){menuButton.addEventListener("click",()=>{const opened=mainMenu.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(opened));});mainMenu.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{mainMenu.classList.remove("open");menuButton.setAttribute("aria-expanded","false");}));}
+document.querySelectorAll(".card-cta").forEach(link=>link.addEventListener("click",()=>{document.getElementById("quote-service").value=link.dataset.service;}));
+const quoteForm=document.getElementById("quote-form");if(quoteForm){quoteForm.addEventListener("submit",function(event){event.preventDefault();const service=document.getElementById("quote-service").value;const zone=document.getElementById("quote-zone").value.trim();const details=document.getElementById("quote-details").value.trim();const message="Hola, Cristalería Hnos. Buacier. Quiero solicitar una cotización.\n\nServicio: "+service+"\nZona: "+zone+"\nDetalles: "+(details||"Pendiente de especificar");if(window.fbq)fbq("track","Lead");window.dataLayer=window.dataLayer||[];dataLayer.push({event:"quote_form_submit",service:service,zone:zone});window.open("https://wa.me/18296962274?text="+encodeURIComponent(message),"_blank","noopener");});}
 document.querySelectorAll('a[href*="wa.me"]').forEach(function(a){
   a.addEventListener('click', function(){
     if (window.fbq) fbq('track', 'Contact');
